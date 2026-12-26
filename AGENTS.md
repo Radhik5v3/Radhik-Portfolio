@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio content (name, links, skills, projects, education, certifications) lives in `src/data/portfolio.ts`; section components in `src/components/portfolio/` read from it and hold no copy of that data. Why: one place to update details.
+- A detail the owner has not supplied is `null` in that file and the UI shows a clear "to be added" state. Why: never present made-up personal data.
+- The site is dark only: the palette is defined once on `:root` in `src/styles.css`, with no light theme or `.dark` block. Why: the owner asked for a dark theme only.
