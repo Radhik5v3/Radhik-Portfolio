@@ -1,24 +1,49 @@
-# Pixel Perfect Replica
+# 🌐 Radhik Sapalapalli | Personal Portfolio
 
-Implement exactly the screenshot and nothing else
+Welcome to my personal portfolio!
 
-This project was built with [Lovable](https://lovable.dev).
+I'm Radhik Sapalapalli, a third-year Computer Science Engineering student and aspiring Software Developer passionate about programming, problem-solving, and building useful applications.
 
-## Build with Lovable
+## 🚀 Live Portfolio
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6cdce109-87d0-4801-b206-e248dbd3a523).
+**Visit my portfolio:**  
+https://radhik5v3.github.io/Radhik-Portfolio/
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## 👩‍💻 About Me
 
-## Development
+- 🎓 B.Tech – Computer Science and Engineering
+- 💻 Interested in Software Development
+- 🌱 Currently improving my Java and Data Structures & Algorithms skills.
+- 🎯 Preparing for software engineering placements.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## 🛠️ Technical Skills
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+- Java
+- C
+- HTML
+- CSS
+- SQL
+
+## 📂 Featured Projects
+
+- Employee Management System
+- Smart ATM
+- Hand Cricket
+- Rock Paper Scissors
+- Calculator
+
+## 🎓 Certifications
+
+- Infosys Certification
+- Tata Forage – GenAI Powered Data Analytics Job Simulation
+- Code Clash Contest
+
+## 🔗 Connect With Me
+
+- **GitHub:** https://github.com/Radhik5v3
+- **LinkedIn:** https://linkedin.com/in/radhik-s
+- **LeetCode:** https://leetcode.com/u/Radhik060/
+
+---
+
+⭐ Thank you for visiting my portfolio!
