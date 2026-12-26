@@ -74,6 +74,15 @@ export const projects: {
   repoUrl: string | null;
 }[] = [
   {
+    // Description from Radhik's résumé; the technologies used are not stated there.
+    title: "Vision X",
+    description:
+      "An AI-powered website that delivers intelligent solutions and insights to its users.",
+    tags: ["AI", "Website"],
+    featured: true,
+    repoUrl: null,
+  },
+  {
     title: "Employee Management System",
     description:
       "A web application for keeping employee records organised in one place — adding, viewing, updating and removing entries through a clean browser interface backed by Java.",
